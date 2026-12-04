@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.4
+
+- The family list (`family.py`) knows the newest Paragon app: PR7-H (batch renamer and media manager),
+  so links between the apps and the PR7-U offer find it.
+
 ## 0.2.3
 
 - The family list (`family.py`) knows the three newest Paragon apps: PR7-HW (hardware information), PR7-BK
